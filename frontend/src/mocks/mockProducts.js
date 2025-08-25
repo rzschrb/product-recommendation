@@ -3,6 +3,7 @@ const mockProducts = [
     id: 1,
     name: 'RD Station CRM',
     category: 'Vendas',
+    url: 'https://www.rdstation.com/produtos/crm/',
     preferences: [
       'Integração fácil com ferramentas de e-mail',
       'Personalização de funis de vendas',
@@ -18,6 +19,7 @@ const mockProducts = [
     id: 2,
     name: 'RD Station Marketing',
     category: 'Marketing',
+    url: 'https://www.rdstation.com/produtos/marketing/',
     preferences: [
       'Automação de marketing',
       'Testes A/B para otimização de campanhas',
@@ -33,6 +35,7 @@ const mockProducts = [
     id: 3,
     name: 'RD Conversas',
     category: 'Omnichannel',
+    url: 'https://www.rdstation.com/produtos/conversas/',
     preferences: [
       'Integração com chatbots',
       'Histórico unificado de interações',
@@ -48,6 +51,7 @@ const mockProducts = [
     id: 4,
     name: 'RD Mentor AI',
     category: 'Uso de Inteligência Artificial',
+    url: 'https://www.rdstation.com/produtos/mentor-ia/',
     preferences: [
       'Análise preditiva de dados',
       'Recomendações personalizadas para usuários',
