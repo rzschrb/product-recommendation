@@ -1,3 +1,27 @@
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
+
+:root {
+  --rd-blue: #00ADE2;
+  --rd-dark-blue: #002233;
+  --rd-gray-50: #F5F5F5;
+  --rd-gray-200: #E5E5E5;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--rd-gray-50);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rd-gray-200);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--rd-blue);
+}

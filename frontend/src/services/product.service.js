@@ -8,6 +8,12 @@ const getProducts = async () => {
     return response.data;
   } catch (error) {
     console.error('Erro ao obter os produtos:', error);
+
+    if (error.code === 'ECONNREFUSED' || error.code === 'ENOTFOUND' || error.message === 'Network Error') {
+      const connectionError = new Error('Erro de conexão');
+      throw connectionError;
+    }
+
     throw error;
   }
 };
